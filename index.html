@@ -227,6 +227,94 @@ html.intro-reduce .intro-char-wrap,html.intro-reduce .intro-char-wrap.ready-char
 html.intro-reduce .intro-arm{animation:none;transform:none}
 
 
+
+/* ===== THEME RESET (shared): drop lime, lavender, heavy pink fills ===== */
+.blob2{display:none!important}
+.hero-glow{background:none!important}
+.ngrid .nstat:nth-child(3),.ngrid .nstat:nth-child(4),.ngrid .nstat:nth-child(7),
+.stat:nth-child(2),.stat:nth-child(3),.stat:nth-child(4),.stat:nth-child(5),
+.work:nth-child(3n+2),.work:nth-child(3n),.service:nth-child(1),.service:nth-child(2),.service:nth-child(3),
+.services.six .service:nth-child(5),.services.six .service:nth-child(6),
+.post:nth-child(4n+2),.post:nth-child(4n+3),.case:nth-child(2),
+.trust span:nth-child(2),.trust span:nth-child(3),.reply:nth-child(2),.reply:nth-child(3),
+.pkg:nth-child(1),.pkg:nth-child(2),.pkg:nth-child(3),.tag:nth-child(2),.tag:nth-child(4),
+.bigstat,.bigstat:nth-child(2){background:#fff!important}
+.band:after,.contact:after{display:none!important}
+.bell-toast:hover{background:#f4f4f5!important}
+.handle-sticker.copied{background:#fff!important}
+
+/* ===== OPTION 2: Crisp White + Charcoal Anchor Bands ===== */
+:root{--bg:#ffffff;--ink:#16171b;--muted:#5f626b;--line:#e4e4e7;--pink:#f2b8cc;--pink2:#ffffff;--lav:#ffffff;--lime:#ffffff;--soft:#f4f4f5}
+body{background:#ffffff;color:#16171b}
+.blob{background:#f1f1f2!important}
+.pfp-card{box-shadow:13px 13px 0 #16171b!important}
+.sticker{background:#16171b!important;color:#fff!important;border-color:#16171b!important}
+.pill{box-shadow:4px 4px 0 #16171b!important}
+.pulse{background:#f2b8cc!important;border-color:#16171b!important}
+.deco .pulse{animation:ping2 1.6s ease-out infinite}
+@keyframes ping2{0%{box-shadow:0 0 0 0 rgba(242,184,204,.9)}100%{box-shadow:0 0 0 8px rgba(242,184,204,0)}}
+h1 em:after{background:#16171b!important;height:6px!important;bottom:0!important;opacity:.9}
+.primary,.hero .btn.primary{background:#16171b!important;color:#fff!important;box-shadow:4px 4px 0 #16171b!important}
+.hero .btn.primary{box-shadow:6px 6px 0 #16171b!important}
+.hero .btn.primary:hover{box-shadow:3px 3px 0 #16171b!important}
+.btn:not(.primary){background:#fff!important;color:#16171b!important}
+.deco-btn.status,.deco-btn.clock{background:#fff!important}
+.status .deco-label{color:#5f626b!important}
+#numbers .nband{background:#16171b!important;color:#fff!important;border-color:#16171b!important;box-shadow:10px 10px 0 #e4e4e7!important}
+.nband-head .eyebrow{color:#f2b8cc!important}
+.nband-head p,.nband-foot{color:#a9abb3!important}
+.nstat{background:#1d1e23!important;border-color:#32333a!important;color:#fff!important}
+.nstat span{color:#a9abb3!important}
+.nstat:hover{box-shadow:5px 7px 0 #f2b8cc!important}
+.nstat.big{background:#23242a!important;border-color:#3a3b43!important}
+.nstat.big:before{background:rgba(242,184,204,.16)!important}
+.nstat .up{background:transparent!important;border:1px solid #f2b8cc!important;color:#f2b8cc!important}
+.nstat .up.plain{background:transparent!important;border-color:#4a4b53!important;color:#c8c9cf!important}
+.marquee{background:#16171b!important;color:#fff!important;border-color:#16171b!important;box-shadow:0 6px 0 #e4e4e7!important}
+.marquee i{color:#f2b8cc!important}
+.feature,.pow-grid .post,.proof-moment{background:#f4f4f5!important}
+.reply{background:#fff!important;border-color:#dcdce0!important}
+.feature,.pow-grid .post{border-color:#16171b!important}
+.feature-tag{background:#16171b!important;color:#fff!important;border-color:#16171b!important}
+.bigstat{background:#16171b!important;color:#fff!important;border-color:#16171b!important}
+.bigstat span{color:#f2b8cc!important}
+.quoteblock{background:#fff!important}
+.post-label,.ba-card.after .ba-tag,.case-stat{background:#16171b!important;color:#fff!important;border-color:#16171b!important;box-shadow:none!important}
+.case-stat.alt{background:#fff!important;color:#16171b!important;border-color:#16171b!important;box-shadow:3px 3px 0 #16171b!important}
+.cases .case{background:#f4f4f5!important}
+.ba-card.before{background:#fff!important;border-color:#dcdce0!important}
+.metric{background:#fff!important}
+.pow-grid .post.wide{box-shadow:6px 6px 0 #16171b!important}
+.step i{background:#16171b!important;color:#fff!important;border-color:#16171b!important}
+.audit{background:#16171b!important;color:#fff!important;border-color:#16171b!important}
+.audit h3{color:#fff!important}
+.audit p{color:#a9abb3!important}
+.audit .btn{background:#fff!important;color:#16171b!important;border-color:#fff!important}
+.band,.contact{background:#16171b!important}
+.band:before,.contact:before{background:rgba(242,184,204,.14)!important}
+.bstat.hl{background:#f2b8cc!important;color:#16171b!important;border-color:#f2b8cc!important}
+.bstat.hl span{color:#5a3342!important}
+.bstat.lime{background:#23242a!important;color:#fff!important;border-color:#f2b8cc!important}
+.bstat.lime span{color:#f2b8cc!important}
+.contact .links a[style]{background:#f2b8cc!important;color:#16171b!important;border-color:#f2b8cc!important}
+.handle-sticker{background:#fff!important;color:#16171b!important}
+.handle-sticker small{color:#5f626b!important}
+.bell-btn{background:#16171b!important;color:#fff!important}
+.fun-toast{box-shadow:5px 5px 0 #f2b8cc!important}
+.fun-toast.big{background:#16171b!important;color:#fff!important}
+.footer-dot{background:#f2b8cc!important}
+.intro{background:#16171b!important;color:#fff!important}
+.intro-eyebrow,.intro-hint{color:#a9abb3!important}
+.intro-card{box-shadow:10px 10px 0 #f2b8cc!important}
+.intro-post{background:#16171b!important;color:#fff!important}
+.intro-post.sent{box-shadow:4px 4px 0 #f2b8cc!important}
+.intro-bar{box-shadow:3px 3px 0 #f2b8cc!important}
+.intro-bar>i{background:#f2b8cc!important}
+/* fix: shared reset outranked the dark stat tiles */
+.ngrid .nstat,.ngrid .nstat:nth-child(3),.ngrid .nstat:nth-child(4),.ngrid .nstat:nth-child(7){background:#1d1e23!important;border-color:#32333a!important;color:#fff!important}
+.ngrid .nstat.big{background:#23242a!important;border-color:#3a3b43!important}
+.bigstats .bigstat,.bigstats .bigstat:nth-child(2){background:#16171b!important;color:#fff!important;border-color:#16171b!important}
+
 </style>
 <script>document.documentElement.classList.add('js');document.documentElement.classList.add((window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)?'intro-reduce':'intro-pending');</script>
 </head>
@@ -267,12 +355,12 @@ html.intro-reduce .intro-arm{animation:none;transform:none}
     d="M124,168 C118,168 115,174 116,182 L118,200 C118,206 124,210 131,210 L137,210 C144,210 148,206 148,200 L146,182 C146,174 142,168 136,168 Z"/>
   <path fill="#101114" stroke="#101114" stroke-width="2.4" stroke-linejoin="round"
     d="M63,204 C63,197 71,194 83,194 C97,194 105,198 105,206 C105,214 95,219 83,219 C69,219 63,214 63,206 Z"/>
-  <path d="M71,208 H97" stroke="#dfff72" stroke-width="2.4" stroke-linecap="round"/>
-  <ellipse cx="69" cy="207" rx="3.2" ry="2.4" fill="#dfff72"/>
+  <path d="M71,208 H97" stroke="#f2b8cc" stroke-width="2.4" stroke-linecap="round"/>
+  <ellipse cx="69" cy="207" rx="3.2" ry="2.4" fill="#2a2b30"/>
   <path fill="#101114" stroke="#101114" stroke-width="2.4" stroke-linejoin="round"
     d="M113,204 C113,197 121,194 133,194 C147,194 155,198 155,206 C155,214 145,219 133,219 C119,219 113,214 113,206 Z"/>
-  <path d="M121,208 H147" stroke="#dfff72" stroke-width="2.4" stroke-linecap="round"/>
-  <ellipse cx="119" cy="207" rx="3.2" ry="2.4" fill="#dfff72"/>
+  <path d="M121,208 H147" stroke="#f2b8cc" stroke-width="2.4" stroke-linecap="round"/>
+  <ellipse cx="119" cy="207" rx="3.2" ry="2.4" fill="#2a2b30"/>
 
   
   <path fill="#fffdf8" stroke="#101114" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"
@@ -322,13 +410,13 @@ html.intro-reduce .intro-arm{animation:none;transform:none}
   
 
     <g transform="translate(104,46) rotate(-16)">
-    <path fill="#dfff72" stroke="#101114" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"
+    <path fill="#2a2b30" stroke="#101114" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"
       d="M-36,4
          C-44,-16 -22,-46 10,-50
          C40,-54 62,-30 52,4
          C30,0 4,6 -12,6
          C-24,6 -32,6 -36,4 Z"/>
-    <path fill="#c8ec4a" stroke="#101114" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"
+    <path fill="#1d1e22" stroke="#101114" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"
       d="M-54,8
          C-54,24 -26,34 4,34
          C34,34 60,24 60,8
@@ -511,7 +599,7 @@ html.intro-reduce .intro-arm{animation:none;transform:none}
       })(i);
     }
     // a few lime sparkles near metrics
-    var colors=['#dfff72','#f7c9d8','#101114'];
+    var colors=['#e4e4e7','#f7c9d8','#101114'];
     var mr=metrics.getBoundingClientRect();
     for(var j=0;j<10;j++){
       (function(n){
@@ -617,9 +705,9 @@ html.intro-reduce .intro-arm{animation:none;transform:none}
 <section id="numbers"><div class="nband">
 <div class="nband-head"><div class="eyebrow">last 3 months on X · from my X Analytics</div><p>My own page is where I test everything before I use it for clients.</p></div>
 <div class="ngrid">
-<div class="nstat big"><span>impressions</span><b data-count="2400000" data-decimals="1">0</b><em class="up">↑ 223%</em><small>Aug 18 to Nov 15, 2026</small></div>
-<div class="nstat "><span>engagements</span><b data-count="175100" data-decimals="0" data-suffix="">0</b><em class="up">↑ 182%</em></div><div class="nstat "><span>likes</span><b data-count="90400" data-decimals="0" data-suffix="">0</b><em class="up">↑ 214%</em></div><div class="nstat "><span>replies</span><b data-count="45200" data-decimals="0" data-suffix="">0</b><em class="up">↑ 173%</em></div><div class="nstat "><span>profile visits</span><b data-count="20100" data-decimals="0" data-suffix="">0</b><em class="up">↑ 201%</em></div>
-<div class="nstat "><span>reposts</span><b data-count="16700" data-decimals="0" data-suffix="">0</b><em class="up">↑ 77%</em></div><div class="nstat "><span>bookmarks</span><b data-count="2400" data-decimals="0" data-suffix="">0</b><em class="up">↑ 510%</em></div><div class="nstat "><span>engagement rate</span><b data-count="7" data-decimals="0" data-suffix="%">0</b></div><div class="nstat"><span>followers</span><b data-count="3400" data-decimals="1">0</b><em class="up plain">2K verified</em></div>
+<div class="nstat big"><span>impressions</span><b data-count="2700000" data-decimals="1">0</b><em class="up">↑ 144%</em><small>Sep 25 to Dec 23, 2026</small></div>
+<div class="nstat "><span>engagements</span><b data-count="180600" data-decimals="0" data-suffix="">0</b><em class="up">↑ 115%</em></div><div class="nstat "><span>likes</span><b data-count="93900" data-decimals="0" data-suffix="">0</b><em class="up">↑ 135%</em></div><div class="nstat "><span>replies</span><b data-count="47300" data-decimals="0" data-suffix="">0</b><em class="up">↑ 107%</em></div><div class="nstat "><span>profile visits</span><b data-count="22500" data-decimals="0" data-suffix="">0</b><em class="up">↑ 153%</em></div>
+<div class="nstat "><span>reposts</span><b data-count="13800" data-decimals="0" data-suffix="">0</b><em class="up">↑ 20%</em></div><div class="nstat "><span>bookmarks</span><b data-count="2700" data-decimals="0" data-suffix="">0</b><em class="up">↑ 389%</em></div><div class="nstat "><span>engagement rate</span><b data-count="6.5" data-decimals="1" data-suffix="%">0</b></div><div class="nstat"><span>followers</span><b data-count="4700" data-decimals="1">0</b><em class="up plain">2K verified</em></div>
 </div>
 <p class="nband-foot">growth compared with the 3 months before</p></div></section>
 <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>social media management</span><i>✦</i><span>ghostwriting</span><i>✦</i><span>reply strategy</span><i>✦</i><span>hooks &amp; threads</span><i>✦</i><span>launch copy</span><i>✦</i><span>content strategy</span><i>✦</i><span>page audits</span><i>✦</i><span>community growth</span><i>✦</i><span>social media management</span><i>✦</i><span>ghostwriting</span><i>✦</i><span>reply strategy</span><i>✦</i><span>hooks &amp; threads</span><i>✦</i><span>launch copy</span><i>✦</i><span>content strategy</span><i>✦</i><span>page audits</span><i>✦</i><span>community growth</span><i>✦</i></div></div>
@@ -1243,7 +1331,7 @@ if it sounds too formal, i rewrite it.
     layer.className='spark-layer';
     layer.setAttribute('aria-hidden','true');
     document.body.appendChild(layer);
-    var colors=['#dfff72','#f7c9d8','#101114','#d9d2ff','#ffffff'];
+    var colors=['#e4e4e7','#f7c9d8','#101114','#ffffff'];
     var n=count||24;
     for(var i=0;i<n;i++){
       var s=document.createElement('span');
@@ -1330,7 +1418,7 @@ if it sounds too formal, i rewrite it.
   });
 
   try{
-    console.log('%cyou build it. i make people care.', 'background:#dfff72;color:#101114;font-weight:900;padding:6px 10px;border:2px solid #101114;font-size:14px;');
+    console.log('%cyou build it. i make people care.', 'background:#141518;color:#ffffff;font-weight:900;padding:6px 10px;border:2px solid #101114;font-size:14px;');
     console.log('%cif you’re inspecting this, you probably care about the work. dm @kelcrown', 'color:#666a73;font-weight:700;padding:4px 0;');
   }catch(e){}
 })();
